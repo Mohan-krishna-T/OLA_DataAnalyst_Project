@@ -1,82 +1,77 @@
-# 📊 Ola Data Analyst Project  
-### 🚖 Ride Analysis for Bengaluru City  
+# 📊 OLA Ride Booking Data Analysis
 
-![Ola_ Dashboard](https://github.com/user-attachments/assets/dd61df56-f7b2-46d2-ab25-8bfe4fc020a4)
+### 🚖 Bengaluru Ride Analytics using MySQL and Power BI
 
+## 📌 Project Overview
 
+This project focuses on analyzing OLA ride-booking data from Bengaluru to understand booking trends, customer behaviour, vehicle performance, revenue and cancellation patterns.
 
-Welcome to my Ola Data Analyst project! This repository contains the complete analysis of **50,000+ Ola ride records** for Bengaluru city over a 1-month period. The project explores booking trends, cancellation patterns, ride demand fluctuations and more using **SQL** and **Power BI** with the goal of uncovering actionable insights.  
+The project uses SQL for data analysis and Power BI for interactive dashboard visualization.
 
----
+## 🛠️ Technologies Used
 
-## 🔍 **Project Overview**  
-This project simulates real-world ride-calling data for Bengaluru and includes 20+ fields such as:  
-- **Date & Time**: Tracks booking trends and peak hours.  
-- **Booking ID**: Unique 10-digit IDs (e.g., `CNR12345678`).  
-- **Booking Status**: Successful, Cancelled (Customer/Driver), or Incomplete.  
-- **Vehicle Type**: Includes categories like Auto, Bike, Prime Sedan, Mini, etc.  
-- **Pickup & Drop Locations**: Randomized across 50 prominent areas in Bengaluru.  
-- **Cancellation Reasons**: Detailed reasons for cancellations by customers and drivers.  
-- **Ride Metrics**: Includes VTAT (Vehicle Time to Arrive), CTAT (Customer Time to Arrive), Ride Distance, and more.  
-- **Payment Methods & Booking Values**: Categorized under specific thresholds for actionable insights.  
+- MySQL
+- SQL
+- Power BI
+- Microsoft Excel
 
----
+## 📂 Dataset Description
 
-## 🛠️ **Tools & Technologies**  
-- **SQL**: Data wrangling, cleaning and querying for insights.  
-- **Power BI**: Dashboard creation and detailed reporting.  
-- **Python/Excel**: Data preprocessing and randomization.  
+The dataset contains 50,000+ OLA booking records with information including:
 
----
+- Booking ID and Booking Status
+- Customer ID
+- Vehicle Type
+- Pickup and Drop Locations
+- Ride Distance
+- Booking Value
+- Payment Method
+- Customer and Driver Ratings
+- Cancellation Reasons
 
-## 🏆 **Key Features**  
-- Maintained **62% success rate** for bookings.  
-- **Cancellation Rates**:  
-  - Customer cancellations: **<7%**  
-  - Driver cancellations: **<18%**  
-- Increased rides on **weekends** and **match days** to simulate real-world demand.  
-- Balanced **order values**:  
-  - **70%** of rides under ₹500  
-  - **28%** of rides above ₹500  
-  - Remaining rides above ₹100.  
-- **Insights**:  
-  - Higher booking values and distances on weekends.  
-  - Common cancellation reasons analyzed for service improvement.  
+## 🎯 Project Objectives
 
----
+1. Analyze successful and cancelled bookings.
+2. Calculate average ride distance by vehicle type.
+3. Identify customers with the highest number of bookings.
+4. Analyze customer and driver cancellation reasons.
+5. Calculate total successful booking revenue.
+6. Compare customer and driver ratings.
+7. Analyze payment methods and booking values.
 
-## 📈 **Dashboards and Insights**  
-- **Power BI Report**: It provides detailed trends and patterns including cancellation analysis, booking success rates and more.  
-- **Dashboard**: It shows interactive visuals for quick insights on **key performance indicators** (KPIs).  
+## 📊 Dashboard Features
 
----
+- Overall Booking Analysis
+- Vehicle Type Analysis
+- Revenue by Payment Method
+- Customer Spending Analysis
+- Ride Distance Distribution
+- Cancellation Analysis
+- Customer and Driver Rating Analysis
 
-## 📊 **Dataset Highlights**  
-Below is an example of how the dataset is structured:  
+## 📁 Repository Structure
 
-| **Date** | **Time** | **Booking ID** | **Booking Status** | **Vehicle Type** | **Pickup Location** | **Drop Location** | **Booking Value** | **Payment Method** |  
-|----------|----------|----------------|---------------------|-------------------|----------------------|-------------------|-------------------|--------------------|  
-| 2024-01-15 | 08:30 AM | CNR12345678 | Successful | Prime Sedan | Koramangala | Whitefield | ₹480 | Online |  
+- `Bengaluru_Ola_Booking_Data.csv` – Booking dataset
+- `Ola_DA_Project.pbix` – Power BI dashboard
+- `README.md` – Project documentation
+- PNG/JPG files – Dashboard visual assets
 
----
+## 🚀 How to Run
 
-## 🚀 **How to Use**  
-1. Clone this repository:  
-   ```bash  
-   git clone https://github.com/Satyam638/Ola-Data-Analyst-Project.git  
-   ```  
-2. Access the Power BI report file and dataset for detailed exploration.  
-3. Use SQL scripts for custom queries on the dataset.  
+1. Download or clone this repository.
+2. Import the CSV dataset into MySQL Workbench.
+3. Create the database and import the booking table.
+4. Execute SQL queries to analyze the data.
+5. Open the `.pbix` file using Power BI Desktop to explore the dashboard.
 
----
+## 👨‍💻 Author
 
-## 📧 **Contact**  
-If you have any questions, suggestions, or would like to collaborate, feel free to reach out:  
-- **Email**: satyamgupta1194843@gmail.com
-- **LinkedIn**: https://www.linkedin.com/in/satyam-gupta-aa92bb220/ 
+**Mohan Krishna T**
 
----
+GitHub: https://github.com/Mohan-krishna-T
 
-### ⭐ **If you found this project useful, don’t forget to star the repository!**  
+## 🙏 Acknowledgement
 
---- 
+This project is based on and inspired by the original OLA Data Analyst project by Satyam638. Original project: https://github.com/Satyam638/OLA_DataAnalyst_Project
+
+Further modifications and personal contributions will be documented as the project develops.
